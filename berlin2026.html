@@ -110,3 +110,405 @@
       border-collapse: collapse;
       font-size: 0.92rem;
     }
+
+    th, td {
+      padding: 12px 16px;
+      text-align: left;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+
+    th {
+      background-color: #fafbfc;
+      color: var(--primary);
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    tr:last-child td {
+      border-bottom: none;
+    }
+
+    .time-col {
+      width: 135px;
+      font-weight: 600;
+      color: var(--accent);
+      white-space: nowrap;
+    }
+
+    .transit-col {
+      width: 28%;
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+
+    .activity-title {
+      font-weight: 600;
+      color: var(--text);
+    }
+
+    .activity-detail {
+      display: block;
+      margin-top: 3px;
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+
+    .tips-card {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 20px;
+      margin-bottom: 20px;
+    }
+
+    .tips-card h3 {
+      color: var(--primary);
+      font-size: 1.1rem;
+      margin-bottom: 10px;
+    }
+
+    .tips-card ul {
+      padding-left: 20px;
+      font-size: 0.92rem;
+    }
+
+    .tips-card li {
+      margin-bottom: 8px;
+    }
+
+    @media (max-width: 640px) {
+      th, td {
+        padding: 10px 12px;
+      }
+      .time-col {
+        white-space: normal;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Berlin 4-Day Family Itinerary (Dec 21–24, 2026)</h1>
+      <p>Base: Novotel Berlin Mitte &bull; Tailored for 2 adults + 3.5-year-old (no daytime nap, 18:00 bedtime)</p>
+      <div class="meta-bar">
+        <span class="badge">Sunset: ~15:55</span>
+        <span class="badge">Hotel Return: ~17:40–17:50 Daily</span>
+        <span class="badge">Transit times are approximate door-to-door estimates</span>
+      </div>
+    </header>
+
+    <!-- DAY 1 -->
+    <section class="day-card">
+      <div class="day-header">
+        <h2>Day 1: Monday, Dec 21 &mdash; Brandenburg Gate, KaDeWe &amp; Breitscheidplatz</h2>
+        <div class="day-focus">Morning open-air landmarks, then City West (all on the direct U2 line back to your hotel).</div>
+      </div>
+      <div class="table-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th>Time</th>
+              <th>Activity &amp; Location</th>
+              <th>Transportation &amp; Duration</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="time-col">09:45 &ndash; 10:00</td>
+              <td><span class="activity-title">Depart Novotel Berlin Mitte</span></td>
+              <td class="transit-col"><strong>U2</strong> from <em>Spittelmarkt</em> to <em>Mohrenstra&szlig;e</em> (3 stops, ~12 mins total)</td>
+            </tr>
+            <tr>
+              <td class="time-col">10:00 &ndash; 11:30</td>
+              <td>
+                <span class="activity-title">Brandenburg Gate &amp; Outdoor WWII History Walk</span>
+                <span class="activity-detail">See the Brandenburg Gate, walk past the outer perimeter of the Holocaust Memorial, the Hitler Bunker plaque, and the open-air Topography of Terror trench.</span>
+              </td>
+              <td class="transit-col"><strong>Walk</strong> between landmarks (~20&ndash;25 mins total walking)</td>
+            </tr>
+            <tr>
+              <td class="time-col">11:30 &ndash; 12:00</td>
+              <td><span class="activity-title">Head west to lunch</span></td>
+              <td class="transit-col"><strong>Walk</strong> to <em>Potsdamer Platz</em> (~8 mins) + <strong>Direct U2</strong> to <em>Wittenbergplatz</em> (5 stops, ~12 mins)</td>
+            </tr>
+            <tr>
+              <td class="time-col">12:00 &ndash; 13:15</td>
+              <td>
+                <span class="activity-title">Lunch at FAUSTUS SCHNITZELHAUS</span>
+                <span class="activity-detail">Wittenbergpl. 2 (opens 12:00; schnitzel, pork knuckle &amp; German classics).</span>
+              </td>
+              <td class="transit-col"><strong>Walk</strong> right outside <em>Wittenbergplatz</em> station (~1 min)</td>
+            </tr>
+            <tr>
+              <td class="time-col">13:15 &ndash; 15:15</td>
+              <td>
+                <span class="activity-title">Warm Indoor Break: KaDeWe &amp; BRLO Chicken &amp; Beer</span>
+                <span class="activity-detail">Tauentzienstra&szlig;e 21&ndash;24 (BRLO is inside KaDeWe on the 6th-floor gourmet food hall; stroller-friendly elevators).</span>
+              </td>
+              <td class="transit-col"><strong>Walk</strong> across Wittenbergplatz (~2 mins)</td>
+            </tr>
+            <tr>
+              <td class="time-col">15:15 &ndash; 15:30</td>
+              <td><span class="activity-title">Head toward the church</span></td>
+              <td class="transit-col"><strong>Walk</strong> west down Tauentzienstra&szlig;e (~8 mins)</td>
+            </tr>
+            <tr>
+              <td class="time-col">15:30 &ndash; 16:00</td>
+              <td>
+                <span class="activity-title">Quick Visit to Kaiser Wilhelm Memorial Church</span>
+                <span class="activity-detail">Breitscheidplatz &mdash; ruined 1890s church spire &amp; glowing blue-glass modern sanctuary.</span>
+              </td>
+              <td class="transit-col">&mdash;</td>
+            </tr>
+            <tr>
+              <td class="time-col">16:00 &ndash; 17:15</td>
+              <td>
+                <span class="activity-title">Weihnachtsmarkt am Breitscheidplatz</span>
+                <span class="activity-detail">Large central market right around the church square with glowing light canopy, vintage carousel &amp; holiday treats.</span>
+              </td>
+              <td class="transit-col"><strong>Right outside the church</strong> (~0 mins)</td>
+            </tr>
+            <tr>
+              <td class="time-col">17:15 &ndash; 17:45</td>
+              <td><span class="activity-title">Return to hotel for 18:00 bedtime</span></td>
+              <td class="transit-col"><strong>Direct U2</strong> from <em>Zoologischer Garten</em> (4-min walk) straight to <em>Spittelmarkt</em> (~25 mins)</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- DAY 2 -->
+    <section class="day-card">
+      <div class="day-header">
+        <h2>Day 2: Tuesday, Dec 22 &mdash; Berlin Wall Tower, Das Lemke Lunch, Museum Island &amp; Rotes Rathaus</h2>
+        <div class="day-focus">Clustered along the Alexanderplatz / Museum Island corridor; catch the 16:30 Flying Santa Claus show.</div>
+      </div>
+      <div class="table-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th>Time</th>
+              <th>Activity &amp; Location</th>
+              <th>Transportation &amp; Duration</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="time-col">09:30 &ndash; 10:00</td>
+              <td><span class="activity-title">Depart Novotel Berlin Mitte</span></td>
+              <td class="transit-col"><strong>U2</strong> <em>Spittelmarkt</em> &rarr; <em>Alexanderplatz</em>, transfer to <strong>U8</strong> &rarr; <em>Bernauer Stra&szlig;e</em> (~22 mins total)</td>
+            </tr>
+            <tr>
+              <td class="time-col">10:00 &ndash; 11:30</td>
+              <td>
+                <span class="activity-title">Dokumentationszentrum Berliner Mauer (Viewing Tower) &amp; Memorial</span>
+                <span class="activity-detail">Take the elevator up the viewing platform to see the preserved Berlin Wall and border strip from above, then walk the outdoor memorial path.</span>
+              </td>
+              <td class="transit-col"><strong>Walk</strong> from <em>Bernauer Stra&szlig;e</em> station (~5 mins)</td>
+            </tr>
+            <tr>
+              <td class="time-col">11:30 &ndash; 12:05</td>
+              <td><span class="activity-title">Head to lunch at Hackescher Markt</span></td>
+              <td class="transit-col"><strong>Direct U8</strong> from <em>Bernauer Stra&szlig;e</em> to <em>Weinmeisterstra&szlig;e</em> (2 stops, ~5 mins) + <strong>Walk</strong> south (~7 mins)</td>
+            </tr>
+            <tr>
+              <td class="time-col">12:15 &ndash; 13:35</td>
+              <td>
+                <span class="activity-title">Lunch at Das Lemke - Brauerei &amp; Deutsche K&uuml;che</span>
+                <span class="activity-detail">S-Bahnbogen 143, Dircksenstra&szlig;e (booked reservation; on-site copper brewing vessels &amp; German classics).</span>
+              </td>
+              <td class="transit-col">&mdash;</td>
+            </tr>
+            <tr>
+              <td class="time-col">13:35 &ndash; 15:15</td>
+              <td>
+                <span class="activity-title">Walk Across Museum Island &amp; Nikolai Quarter</span>
+                <span class="activity-detail">Stroll past Berliner Dom, the Lustgarten, and the Spree river colonnades (paved and stroller-friendly), with a warm caf&eacute; stop in Nikolaiviertel.</span>
+              </td>
+              <td class="transit-col"><strong>Walk</strong> south across the bridge (~5&ndash;7 mins)</td>
+            </tr>
+            <tr>
+              <td class="time-col">15:15 &ndash; 17:30</td>
+              <td>
+                <span class="activity-title">Rotes Rathaus (Berliner Weihnachtszeit) &amp; Humboldt Forum Markets</span>
+                <span class="activity-detail"><strong>16:30 Flying Santa Claus show</strong> over the Neptune Fountain plaza, plus 50m Ferris wheel, ice rink &amp; vintage kids' rides.</span>
+              </td>
+              <td class="transit-col"><strong>Walk</strong> across the bridge (~5 mins)</td>
+            </tr>
+            <tr>
+              <td class="time-col">17:30 &ndash; 17:45</td>
+              <td><span class="activity-title">Return to hotel for 18:00 bedtime</span></td>
+              <td class="transit-col"><strong>Walk</strong> south across Fischerinsel (~12 mins)</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- DAY 3 -->
+    <section class="day-card">
+      <div class="day-header">
+        <h2>Day 3: Wednesday, Dec 23 &mdash; Reichstag Dome, Augustiner Lunch, Jewish Museum &amp; Potsdamer Platz</h2>
+        <div class="day-focus">Unhurried lunch before a 1-hour Jewish Museum visit, finishing at Potsdamer Platz on the direct U2 line back.</div>
+      </div>
+      <div class="table-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th>Time</th>
+              <th>Activity &amp; Location</th>
+              <th>Transportation &amp; Duration</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="time-col">09:30 &ndash; 09:50</td>
+              <td>
+                <span class="activity-title">Depart Novotel Berlin Mitte</span>
+                <span class="activity-detail">Arrive 15 mins early for ID &amp; security check; bring original adult passports/IDs.</span>
+              </td>
+              <td class="transit-col"><strong>U2</strong> <em>Spittelmarkt</em> &rarr; <em>Mohrenstra&szlig;e</em> (~12 mins) + <strong>Walk</strong> past Brandenburg Gate (~8 mins), or <strong>U2 + U5</strong> to <em>Bundestag</em></td>
+            </tr>
+            <tr>
+              <td class="time-col">10:00 &ndash; 11:15</td>
+              <td>
+                <span class="activity-title">Reichstag Dome &amp; Roof Terrace</span>
+                <span class="activity-detail">Spiral glass ramp &amp; panoramic city views (pre-booked ticket).</span>
+              </td>
+              <td class="transit-col">&mdash;</td>
+            </tr>
+            <tr>
+              <td class="time-col">11:15 &ndash; 12:15</td>
+              <td>
+                <span class="activity-title">Stroll down Friedrichstra&szlig;e to Gendarmenmarkt</span>
+                <span class="activity-detail">Optional warm-up stop at Ritter Sport Bunte Schokowelt right along the way.</span>
+              </td>
+              <td class="transit-col"><strong>Walk</strong> down Friedrichstra&szlig;e (~15&ndash;20 mins)</td>
+            </tr>
+            <tr>
+              <td class="time-col">12:15 &ndash; 13:55</td>
+              <td>
+                <span class="activity-title">Lunch at Augustiner am Gendarmenmarkt</span>
+                <span class="activity-detail">Charlottenstra&szlig;e 55 (booked reservation; relaxed, unhurried lunch).</span>
+              </td>
+              <td class="transit-col">&mdash;</td>
+            </tr>
+            <tr>
+              <td class="time-col">13:55 &ndash; 14:20</td>
+              <td><span class="activity-title">Head to Jewish Museum Berlin</span></td>
+              <td class="transit-col"><strong>Walk</strong> to <em>Stadtmitte</em> (~4 mins) + <strong>Direct U6</strong> to <em>Hallesches Tor</em> (~6 mins) + <strong>Walk</strong> (~7 mins)</td>
+            </tr>
+            <tr>
+              <td class="time-col">14:30 &ndash; 15:30</td>
+              <td>
+                <span class="activity-title">Jewish Museum Berlin (1 hour)</span>
+                <span class="activity-detail">Lindenstra&szlig;e 9&ndash;14; take the main elevator straight up to the bright upper galleries &amp; calm glass-roofed courtyard.</span>
+              </td>
+              <td class="transit-col">&mdash;</td>
+            </tr>
+            <tr>
+              <td class="time-col">15:30 &ndash; 17:15</td>
+              <td>
+                <span class="activity-title">Winter World &amp; Christmas Market at Potsdamer Platz</span>
+                <span class="activity-detail">Open-plan market with dusk lights, giant winter toboggan slide, ice rink &amp; food stalls.</span>
+              </td>
+              <td class="transit-col"><strong>Taxi/Uber</strong> (~10 mins) or <strong>U-Bahn</strong> (~15 mins)</td>
+            </tr>
+            <tr>
+              <td class="time-col">17:15 &ndash; 17:40</td>
+              <td><span class="activity-title">Return to hotel for 18:00 bedtime</span></td>
+              <td class="transit-col"><strong>Direct U2</strong> from <em>Potsdamer Platz</em> to <em>Spittelmarkt</em> (4 stops, ~12 mins)</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- DAY 4 -->
+    <section class="day-card">
+      <div class="day-header">
+        <h2>Day 4: Thursday, Dec 24 (Christmas Eve) &mdash; East Side Gallery &amp; Gendarmenmarkt</h2>
+        <div class="day-focus">Morning mural stroll, pre-cutoff grocery/lunch stop at Ostbahnhof, and evening lights at Gendarmenmarkt.</div>
+      </div>
+      <div class="note-box">
+        <strong>Christmas Eve Timing Note:</strong> REWE Ostbahnhof closes early on Dec 24 (typically 12:00 or 13:00). Shop right after your East Side Gallery walk. EDEKA at Bahnhof Friedrichstra&szlig;e stays open until 17:00 as an afternoon backup.
+      </div>
+      <div class="table-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th>Time</th>
+              <th>Activity &amp; Location</th>
+              <th>Transportation &amp; Duration</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="time-col">09:30 &ndash; 09:55</td>
+              <td><span class="activity-title">Depart Novotel Berlin Mitte</span></td>
+              <td class="transit-col"><strong>Walk</strong> to <em>Jannowitzbr&uuml;cke</em> (~12 mins) + <strong>S-Bahn (S3, S5, S7, or S9)</strong> 1 stop to <em>Ostbahnhof</em> (~3 mins), or <strong>U2</strong> via <em>Alexanderplatz</em> (~18 mins)</td>
+            </tr>
+            <tr>
+              <td class="time-col">10:00 &ndash; 11:15</td>
+              <td>
+                <span class="activity-title">East Side Gallery Morning Walk</span>
+                <span class="activity-detail">Walk the wide riverside path across from Ostbahnhof (~400&ndash;500m to spot the Trabant car mural and Fraternal Kiss, then turn back at your daughter's pace).</span>
+              </td>
+              <td class="transit-col"><strong>Walk</strong> from <em>Ostbahnhof</em> exit (~2 mins)</td>
+            </tr>
+            <tr>
+              <td class="time-col">11:15 &ndash; 12:30</td>
+              <td>
+                <span class="activity-title">Supermarket Run &amp; Warm Lunch at Ostbahnhof</span>
+                <span class="activity-detail">Pick up milk, fruit, snacks, and evening food at REWE Ostbahnhof before its 12:00/13:00 closing, then grab warm lunch from station bakeries or eateries.</span>
+              </td>
+              <td class="transit-col"><strong>Walk</strong> back into <em>Ostbahnhof</em> (~2 mins)</td>
+            </tr>
+            <tr>
+              <td class="time-col">12:30 &ndash; 13:00</td>
+              <td><span class="activity-title">Return to hotel</span></td>
+              <td class="transit-col"><strong>S-Bahn</strong> to <em>Jannowitzbr&uuml;cke</em> + <strong>Walk</strong> (~15 mins total)</td>
+            </tr>
+            <tr>
+              <td class="time-col">13:00 &ndash; 15:30</td>
+              <td>
+                <span class="activity-title">Hotel Quiet Play &amp; Warm-Up</span>
+                <span class="activity-detail">Unpack groceries and rest in room with travel toys before evening.</span>
+              </td>
+              <td class="transit-col">&mdash;</td>
+            </tr>
+            <tr>
+              <td class="time-col">15:30 &ndash; 17:30</td>
+              <td>
+                <span class="activity-title">WeihnachtsZauber at Gendarmenmarkt</span>
+                <span class="activity-detail">Open until 18:00 on Dec 24; heated craft/dining tents for an early dinner, live music &amp; twin cathedrals (&euro;2 adult entry, kids under 12 free).</span>
+              </td>
+              <td class="transit-col"><strong>Walk</strong> (~15 mins) or <strong>U2</strong> <em>Spittelmarkt</em> &rarr; <em>Hausvogteiplatz</em> (1 stop, ~7 mins)</td>
+            </tr>
+            <tr>
+              <td class="time-col">17:30 &ndash; 17:50</td>
+              <td><span class="activity-title">Return to hotel for early Christmas Eve dinner &amp; 18:00 bedtime</span></td>
+              <td class="transit-col"><strong>Walk</strong> (~15 mins) or <strong>U2</strong> <em>Hausvogteiplatz</em> &rarr; <em>Spittelmarkt</em> (~7 mins)</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- KEY REMINDERS -->
+    <section class="tips-card">
+      <h3>Key Reminders for Smooth Execution</h3>
+      <ul>
+        <li><strong>Flying Santa Claus (Tue, Dec 22):</strong> Gather near the Neptune Fountain plaza a few minutes before <strong>16:30</strong> for a clear view of the sleigh flying overhead.</li>
+        <li><strong>Reichstag Dome (Wed, Dec 23):</strong> Bring original passports or EU national IDs for both adults, and ensure your 3.5-year-old is listed on the booking confirmation.</li>
+        <li><strong>Jewish Museum (Wed, Dec 23):</strong> Use the main elevator straight up to the upper galleries to skip the slanted concrete basement axes and Holocaust Tower if they feel intense for a sensitive toddler.</li>
+        <li><strong>Cash for Markets:</strong> Carry &euro;2 coins and small bills for Gendarmenmarkt entry (&euro;2/adult), food stalls, and cup deposits (<em>Pfand</em>).</li>
+        <li><strong>Departure Morning (Dec 25):</strong> REWE (typically 08:00&ndash;22:00) and station bakeries inside Berlin Hauptbahnhof open on Christmas Day morning for train breakfast and snacks.</li>
+      </ul>
+    </section>
+  </div>
+</body>
+</html>
